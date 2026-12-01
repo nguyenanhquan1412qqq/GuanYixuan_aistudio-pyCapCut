@@ -1,0 +1,5 @@
+{
+  "name": "pyCapCut",
+  "description": "Lightweight interactive studio and generator for creating, inspecting, and editing CapCut drafts with multi-track timelines, keyframes, effects, SRT subtitles, and template mode.",
+  "requestFramePermissions": []
+}
